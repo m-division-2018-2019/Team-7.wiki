@@ -1,3 +1,2 @@
-# Welcome to the Team-7 wiki!
-## 123456
-### 12596
+# Team-7 wiki!
+![](https://wallpapercave.com/wp/wp3814355.jpg)
