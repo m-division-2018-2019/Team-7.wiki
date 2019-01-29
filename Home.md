@@ -1,2 +1,5 @@
 # Team-7 wiki!
-![](https://wallpapercave.com/wp/wp3814355.jpg)
+## Team Members
+### Chetan Ksheersagar
+### Tejas Rattihalli
+### Indrajith Kesti
