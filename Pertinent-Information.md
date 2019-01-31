@@ -2,7 +2,7 @@
 
 A device capable of receiving message and then converting it to a Braille code has to be designed and prepared.
 ***
-**Where these kind of machines or devices built ? 🤔 🤔 🤔 🤔**
+**Where these kind of machines or devices built or designed ? 🤔 🤔 🤔 🤔**
 
 The answer is **YES**. The first practical application of computer translation and production of Braille used mainframe computers at the American Printing House for the Blind of Louisville, Kentuck.
 
@@ -31,7 +31,8 @@ _As the device we want to create or recreate is already been developed we will t
 8. Stepper Motor with Drivers.
 9. Camera.
 
-Credits : https://www.youtube.com/watch?v=Cs96dkFg2wA            
+Credits 👍 🥇 
+https://www.youtube.com/watch?v=Cs96dkFg2wA            
 https://www.youtube.com/watch?v=e5dcvkylgz4                                                  
 https://www.youtube.com/watch?v=v1g8lJbK9u4&t=15s
 ***
@@ -50,3 +51,11 @@ The main Application of this device is to Print or Generate Braille of the input
 |7.|USB Connectors| ![](https://aws.robu.in/wp-content/uploads/2015/01/58540_16995.jpg)|It connects the Arduino Mega 2560 and the signal transmitter( may be a pc, laptop, mobile,etc)||
 |8.|Stepper Motor with Drivers|![](https://hobbytronics.pk/wp-content/uploads/Stepper-Motor-with-Driver.jpg)|It is the main component that gives the output by giving the corresponding codes of the input||
 |9.|Camera|![](https://ae01.alicdn.com/kf/HTB1E6fJRFXXXXbyXVXXq6xXFXXX6.jpg?size=254116&height=850&width=850&hash=ed1099f36376e5ed66aada3ec0b759b4)|It can recognize the text and can sent the signal to the Arduino which can further process and give output|https://www.youtube.com/watch?v=v1g8lJbK9u4&t=15s|
+
+***
+
+References
+1. https://www.youtube.com/watch?v=v1g8lJbK9u4&t=15s
+2. https://www.youtube.com/watch?v=Cs96dkFg2wA            
+3. https://www.youtube.com/watch?v=e5dcvkylgz4
+4. https://www.techwalla.com/articles/the-functions-of-a-breadboard
