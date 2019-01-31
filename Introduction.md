@@ -12,9 +12,8 @@ Some of the images gives the conversion of Alphabets and Numbers to Braille in F
 ![](https://twistedsifter.files.wordpress.com/2018/04/universal-typeface-braille-neue-combines-braille-and-english-characters-by-kosuke-takahashi-3.jpg?w=800&h=600)                    
 Fig.1 Braille [1]
 All the alphabets ,numbers or characters in braille are represented by a maximum of 6 dots in a 3x2 doted system
-                               * * 
-                               * * 
-                               * * 
+![](https://images.adsttc.com/media/images/5930/c204/e58e/ced5/4700/00f3/slideshow/braille.jpg?1496367618)
+Fig.2 [2]
 
 Application 
 
@@ -22,3 +21,4 @@ Application
 Reference : 
 Web Page
 [1] Artist Designs Universal Typeface That Combines Braille With English Alphabet,  https://twistedsifter.com/2018/04/universal-typeface-combines-braille-with-english-alphabet/
+[2] https://www.archdaily.com/872710/a-simple-guide-to-using-the-ada-standards-for-accessible-design-guidelines/5930c204e58eced5470000f3-a-simple-guide-to-using-the-ada-standards-for-accessible-design-guidelines-image
