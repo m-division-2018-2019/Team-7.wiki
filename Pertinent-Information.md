@@ -13,3 +13,10 @@ During the 1960s, there was an MIT project to automate the production of braille
 At the first International Workshop on Computerized Braille Production, held in Muenster, Germany, March 1973, many braille-translation projects from around the world were described.
 
 An archive of documents on the history of braille, braille translation, and some braille devices is maintained by Duxbury Systems.
+
+![](https://wp-assets.futurism.com/2017/05/Braille-device.jpg)
+Image credit: Lemelson/MIT
+
+_As the device we want to create or recreate is already been developed we will take the information of the components and the electronic circuits used._
+
+**Components**
