@@ -31,6 +31,5 @@ _As the device we want to create or recreate is already been developed we will t
 8. Stepper Motor with Drivers.
 
 Credits : https://www.youtube.com/watch?v=Cs96dkFg2wA
-
-          https://www.youtube.com/watch?v=e5dcvkylgz4
+https://www.youtube.com/watch?v=e5dcvkylgz4
 ***
