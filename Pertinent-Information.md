@@ -1,7 +1,7 @@
 **As per the selected Need Statement**
 
 A device capable of receiving message and then converting it to a Braille code has to be designed and prepared.
-
+***
 **Where these kind of machines or devices built ? 🤔 🤔 🤔 🤔**
 
 The answer is **YES**. The first practical application of computer translation and production of Braille used mainframe computers at the American Printing House for the Blind of Louisville, Kentuck.
@@ -16,9 +16,9 @@ An archive of documents on the history of braille, braille translation, and some
 
 ![](https://wp-assets.futurism.com/2017/05/Braille-device.jpg)
 Image credit: Lemelson/MIT
-
+***
 _As the device we want to create or recreate is already been developed we will take the information of the components and the electronic circuits used._
-
+***
 **Components**
 🕵️‍♂️🕵️‍♂️🕵️‍♂️🕵️‍♂️🕵️‍♂️🕵️‍♂️
 1. Arduino Mega 2560.
@@ -29,4 +29,5 @@ _As the device we want to create or recreate is already been developed we will t
 6. Adapter.
 7. USB Connectors.
 8. Stepper Motor with Drivers.
+
 Credits : https://www.youtube.com/watch?v=Cs96dkFg2wA
