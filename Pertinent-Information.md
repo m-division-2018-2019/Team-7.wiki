@@ -1,8 +1,13 @@
 **As per the selected Need Statement **
+
 A device capable of receiving message and then converting it to a Braille code has to be designed and prepared.
+
 Where these kind of machines or devices built ? 🤔 🤔 🤔 🤔
+
 The answer is **YES**. The first practical application of computer translation and production of Braille used mainframe computers at the American Printing House for the Blind of Louisville, Kentuck.
+
 So lets get to the History of it..........
+
 During the 1960s, there was an MIT project to automate the production of braille. Robert Mann wrote and supervised software for braille translation called DOTSYS, while another group created an embossing device which became known as the "M.I.T. Braillemboss.". Eventually, MIT outsourced the software work to Mitre Corporation. The Mitre Corporation team of Robert Gildea, Jonathan Millen, Reid Gerhart and Joseph Sullivan (now president of Duxbury Systems) developed DOTSYS III, the first braille translator written in a portable programming language. DOTSYS III was developed for the Atlanta Public Schools as a public domain program.
 
 At the first International Workshop on Computerized Braille Production, held in Muenster, Germany, March 1973, many braille-translation projects from around the world were described.
