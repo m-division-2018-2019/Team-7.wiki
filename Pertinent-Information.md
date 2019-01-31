@@ -32,7 +32,8 @@ _As the device we want to create or recreate is already been developed we will t
 9. Camera.
 
 Credits : https://www.youtube.com/watch?v=Cs96dkFg2wA            
-https://www.youtube.com/watch?v=e5dcvkylgz4     https://www.youtube.com/watch?v=v1g8lJbK9u4&t=15s
+https://www.youtube.com/watch?v=e5dcvkylgz4                                                  
+https://www.youtube.com/watch?v=v1g8lJbK9u4&t=15s
 ***
 **Components and Their Mechanisms** are listed in the table below
 
@@ -44,3 +45,8 @@ The main Application of this device is to Print or Generate Braille of the input
 |2.|Assorted LED Lights|![](https://images-na.ssl-images-amazon.com/images/I/41oq3lDY5yL._SX342_.jpg)| Used to comment on the signals recieved|https://www.youtube.com/watch?v=Cs96dkFg2wA|
 |3.|Wires (Male to Female) (Female to Female)|![](https://media.rs-online.com/t_large/F7916454-01.jpg)|Used to connect the Arduino with the Relay and Breadboards||
 |4.|IR Sensor|![](https://d3b8hk1o42ev08.cloudfront.net/wp-content/uploads/2018/07/ir-sensor.jpg)|Used to indicate and receive the IR signals sent by any IR transmitter||
+|5|Breadboard|![](https://www.elementzonline.com/image/cache/catalog/data/products/Tools%20and%20Equipments/Bread%20Board/breadboard-GL-12-500x500-600x315.jpg)|A breadboard is a platform you can use to build and test electronic circuits, usually without having to do any soldering. Certain parts of the breadboard are wired together so that electricity can flow from component to component in orderly rows|https://www.techwalla.com/articles/the-functions-of-a-breadboard|
+|6.|Adapter|![](https://c.76.my/Malaysia/ac-to-dc-12v-2a-switching-power-supply-adapter-adaptor-cctv-camera-gwelectric-1802-02-GWELECTRIC@8.jpg)|It is used for the functioning and powering the Arduino Mega 2560||
+|7.|USB Connectors| ![](https://aws.robu.in/wp-content/uploads/2015/01/58540_16995.jpg)|It connects the Arduino Mega 2560 and the signal transmitter( may be a pc, laptop, mobile,etc)||
+|8.|Stepper Motor with Drivers|![](https://hobbytronics.pk/wp-content/uploads/Stepper-Motor-with-Driver.jpg)|It is the main component that gives the output by giving the corresponding codes of the input||
+|9.|Camera|![](https://ae01.alicdn.com/kf/HTB1E6fJRFXXXXbyXVXXq6xXFXXX6.jpg?size=254116&height=850&width=850&hash=ed1099f36376e5ed66aada3ec0b759b4)|It can recognize the text and can sent the signal to the Arduino which can further process and give output|https://www.youtube.com/watch?v=v1g8lJbK9u4&t=15s|
