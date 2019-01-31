@@ -30,6 +30,9 @@ _As the device we want to create or recreate is already been developed we will t
 7. USB Connectors.
 8. Stepper Motor with Drivers.
 
-Credits : https://www.youtube.com/watch?v=Cs96dkFg2wA|||||
+Credits : https://www.youtube.com/watch?v=Cs96dkFg2wA    |||||    
 https://www.youtube.com/watch?v=e5dcvkylgz4
 ***
+**Components and Their Mechanisms** are listed in the table below
+The main Application of this device is to Print or Generate Braille of the input command
+|** Serial No. **|** Components Used **|** Mechanism / Principle **|** Links **|
