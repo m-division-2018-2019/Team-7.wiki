@@ -11,6 +11,7 @@ Every **Alphabet,Numbers,Symbols** and **Characters** can be converted to Braill
 Some of the images gives the conversion of Alphabets and Numbers to Braille in Fig.1 
 ![](https://twistedsifter.files.wordpress.com/2018/04/universal-typeface-braille-neue-combines-braille-and-english-characters-by-kosuke-takahashi-3.jpg?w=800&h=600)                    
 Fig.1 Braille [1]
+
 All the alphabets ,numbers or characters in braille are represented by a maximum of 6 dots in a 3x2 doted system
 ![](https://images.adsttc.com/media/images/5930/c204/e58e/ced5/4700/00f3/slideshow/braille.jpg?1496367618)
 Fig.2 [2]
