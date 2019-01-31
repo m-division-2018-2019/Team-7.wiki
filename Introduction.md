@@ -21,6 +21,12 @@ As the technology is being developed extremely faster way the need also gets inc
 This tech piece can be used to read any on net or digital information , books and many other things. It can be used to work on web too.
 ![](https://camo.githubusercontent.com/e53cc76f8f18d6dcb71fb068ae2e8436d7ce76c7/687474703a2f2f6e6577732e6d69742e6564752f73697465732f6d69742e6564752e6e6577736f66666963652f66696c65732f696d616765732f323031352f4d49542d626c696e642d7265616465722d30315f302e6a7067)
 Fig.3 Braille Generator used to read online content.
+
+2. Digital Messaging.
+this technology can be used in a watch so as to receive messages from other source and can be able to receive. It can also be used to check the time, location, etc.
+![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRjQiAeFwcAF9VLJI5bkOzsgxUYeI5U-PnsgVkQNBM5N4tHgmjm)![](https://static.dezeen.com/uploads/2017/09/dot-braille-smartwatch_dezeen_2364_col_3-SQUARE.jpg)
+
+ 
 ***
 Reference : 
 Web Page
