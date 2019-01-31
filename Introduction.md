@@ -9,7 +9,15 @@ Braille is a system of touch reading and writing for blind persons in which rais
 
 Every **Alphabet,Numbers,Symbols** and **Characters** can be converted to Braille.
 Some of the images gives the conversion of Alphabets and Numbers to Braille in Fig.1 
-![](https://twistedsifter.files.wordpress.com/2018/04/universal-typeface-braille-neue-combines-braille-and-english-characters-by-kosuke-takahashi-3.jpg?w=800&h=600)                    Fig.1 Braille [1]
+![](https://twistedsifter.files.wordpress.com/2018/04/universal-typeface-braille-neue-combines-braille-and-english-characters-by-kosuke-takahashi-3.jpg?w=800&h=600)                    
+Fig.1 Braille [1]
+All the alphabets ,numbers or characters in braille are represented by a maximum of 6 dots in a 3x2 doted system
+                               * * 
+                               * * 
+                               * * 
+
+Application 
+
 ***
 Reference : 
 Web Page
