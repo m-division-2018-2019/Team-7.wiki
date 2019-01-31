@@ -26,6 +26,8 @@ Fig.3 Braille Generator used to read online content.
 this technology can be used in a watch so as to receive messages from other source and can be able to receive. It can also be used to check the time, location, etc.
 ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRjQiAeFwcAF9VLJI5bkOzsgxUYeI5U-PnsgVkQNBM5N4tHgmjm)![](https://static.dezeen.com/uploads/2017/09/dot-braille-smartwatch_dezeen_2364_col_3-SQUARE.jpg)
 Fig.4 Message received on a Braille generation watch.
+
+**And their exist many more application of Braille generator.........................................**
  
 ***
 Reference : 
