@@ -9,9 +9,8 @@ Braille is a system of touch reading and writing for blind persons in which rais
 
 Every **Alphabet,Numbers,Symbols** and **Characters** can be converted to Braille.
 Some of the images gives the conversion of Alphabets and Numbers to Braille in Fig.1 
-![](https://twistedsifter.files.wordpress.com/2018/04/universal-typeface-braille-neue-combines-braille-and-english-characters-by-kosuke-takahashi-3.jpg?w=800&h=600)
-                           Fig.1 Braille [1]
+![](https://twistedsifter.files.wordpress.com/2018/04/universal-typeface-braille-neue-combines-braille-and-english-characters-by-kosuke-takahashi-3.jpg?w=800&h=600)                    Fig.1 Braille [1]
 ***
 Reference : 
 Web Page
-[1] Artist Designs Universal Typeface That Combines Braille With English Alphabet, https://twistedsifter.com/2018/04/universal-typeface-combines-braille-with-english-alphabet/
+[1] Artist Designs Universal Typeface That Combines Braille With English Alphabet,  https://twistedsifter.com/2018/04/universal-typeface-combines-braille-with-english-alphabet/
