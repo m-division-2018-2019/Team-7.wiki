@@ -20,3 +20,13 @@ Image credit: Lemelson/MIT
 _As the device we want to create or recreate is already been developed we will take the information of the components and the electronic circuits used._
 
 **Components**
+🕵️‍♂️🕵️‍♂️🕵️‍♂️🕵️‍♂️🕵️‍♂️🕵️‍♂️
+1. Arduino Mega 2560.
+2. Led Lights.
+3. Wires (Male to Female, Female to Female).
+4. IR Sensor.
+5. Breadboard.
+6. Adapter.
+7. USB Connectors.
+8. Stepper Motor with Drivers.
+Credits : https://www.youtube.com/watch?v=Cs96dkFg2wA
