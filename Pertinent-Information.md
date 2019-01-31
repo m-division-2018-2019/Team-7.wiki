@@ -59,3 +59,7 @@ References
 2. https://www.youtube.com/watch?v=Cs96dkFg2wA            
 3. https://www.youtube.com/watch?v=e5dcvkylgz4
 4. https://www.techwalla.com/articles/the-functions-of-a-breadboard
+
+***
+
+🕐 🕑 🕒 🕓 🕔 🕕 🕖 🕗 🕘 🕙 🕚 🕛 🕜 🕝 🕞 🕟 🕠 🕡 🕢 🕣 🕤 🕥 🕦 🕧
