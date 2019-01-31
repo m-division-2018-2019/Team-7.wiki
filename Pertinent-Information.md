@@ -37,5 +37,9 @@ https://www.youtube.com/watch?v=e5dcvkylgz4
 
 The main Application of this device is to Print or Generate Braille of the input command
 
-|** Serial No. **|** Components Used **|** Image **|** Mechanism / Principle **|** Links **|
-|1.| Arduino Mega 2560 | ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSbQotjeFTcIpc2Hc5LuNstQOOKlLPTqEhTG2SHXTGNubYX6moX)| can receive WiFi messages, also can trigger the Steeper motor and many other operations|  |
+| Serial No. | Components Used | Image | Mechanism / Principle | Links |
+|---|----|---|---|---|
+|1.| Arduino Mega 2560 | ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSbQotjeFTcIpc2Hc5LuNstQOOKlLPTqEhTG2SHXTGNubYX6moX)| Can receive WiFi messages, also can trigger the Steeper motor and many other operations|  |
+|2.|Assorted LED Lights|![](https://images-na.ssl-images-amazon.com/images/I/41oq3lDY5yL._SX342_.jpg)| Used to comment on the signals recieved|https://www.youtube.com/watch?v=Cs96dkFg2wA|
+|3.|Wires (Male to Female) (Female to Female)|![](https://media.rs-online.com/t_large/F7916454-01.jpg)|Used to connect the Arduino with the Relay and Breadboards||
+|4.|IR Sensor|![](https://d3b8hk1o42ev08.cloudfront.net/wp-content/uploads/2018/07/ir-sensor.jpg)|Used to indicate and receive the IR signals sent by any IR transmitter||
