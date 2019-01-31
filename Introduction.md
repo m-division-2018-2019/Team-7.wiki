@@ -32,6 +32,8 @@ Fig.4 Message received on a Braille generation watch.
  
 ***
 Reference : 
+
 Web Page
+
 [1] Artist Designs Universal Typeface That Combines Braille With English Alphabet,  https://twistedsifter.com/2018/04/universal-typeface-combines-braille-with-english-alphabet/
 [2] https://www.archdaily.com/872710/a-simple-guide-to-using-the-ada-standards-for-accessible-design-guidelines/5930c204e58eced5470000f3-a-simple-guide-to-using-the-ada-standards-for-accessible-design-guidelines-image
