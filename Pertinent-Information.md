@@ -29,9 +29,10 @@ _As the device we want to create or recreate is already been developed we will t
 6. Adapter.
 7. USB Connectors.
 8. Stepper Motor with Drivers.
+9. Camera.
 
-Credits : https://www.youtube.com/watch?v=Cs96dkFg2wA    |||||    
-https://www.youtube.com/watch?v=e5dcvkylgz4
+Credits : https://www.youtube.com/watch?v=Cs96dkFg2wA            
+https://www.youtube.com/watch?v=e5dcvkylgz4     https://www.youtube.com/watch?v=v1g8lJbK9u4&t=15s
 ***
 **Components and Their Mechanisms** are listed in the table below
 
