@@ -16,7 +16,11 @@ All the alphabets ,numbers or characters in braille are represented by a maximum
 Fig.2 [2]
 
 Application 
-
+As the technology is being developed extremely faster way the need also gets increases. So the Braille Generator can find vast applications in the day to day life some of them are listed below.
+1. Digital Reading.
+This tech piece can be used to read any on net or digital information , books and many other things. It can be used to work on web too.
+![](https://camo.githubusercontent.com/e53cc76f8f18d6dcb71fb068ae2e8436d7ce76c7/687474703a2f2f6e6577732e6d69742e6564752f73697465732f6d69742e6564752e6e6577736f66666963652f66696c65732f696d616765732f323031352f4d49542d626c696e642d7265616465722d30315f302e6a7067)
+Fig.3 Braille Generator used to read online content.
 ***
 Reference : 
 Web Page
