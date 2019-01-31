@@ -1,8 +1,8 @@
-**As per the selected Need Statement **
+**As per the selected Need Statement**
 
 A device capable of receiving message and then converting it to a Braille code has to be designed and prepared.
 
-Where these kind of machines or devices built ? 🤔 🤔 🤔 🤔
+**Where these kind of machines or devices built ? 🤔 🤔 🤔 🤔**
 
 The answer is **YES**. The first practical application of computer translation and production of Braille used mainframe computers at the American Printing House for the Blind of Louisville, Kentuck.
 
