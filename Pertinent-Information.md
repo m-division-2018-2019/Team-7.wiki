@@ -34,6 +34,8 @@ Credits : https://www.youtube.com/watch?v=Cs96dkFg2wA    |||||
 https://www.youtube.com/watch?v=e5dcvkylgz4
 ***
 **Components and Their Mechanisms** are listed in the table below
+
 The main Application of this device is to Print or Generate Braille of the input command
 
-|** Serial No. **|** Components Used **|** Mechanism / Principle **|** Links **|
+|** Serial No. **|** Components Used **|** Image **|** Mechanism / Principle **|** Links **|
+|1.| Arduino Mega 2560 | ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSbQotjeFTcIpc2Hc5LuNstQOOKlLPTqEhTG2SHXTGNubYX6moX)| can receive WiFi messages, also can trigger the Steeper motor and many other operations|  |
