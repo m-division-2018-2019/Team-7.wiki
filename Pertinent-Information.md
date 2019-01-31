@@ -35,4 +35,5 @@ https://www.youtube.com/watch?v=e5dcvkylgz4
 ***
 **Components and Their Mechanisms** are listed in the table below
 The main Application of this device is to Print or Generate Braille of the input command
+
 |** Serial No. **|** Components Used **|** Mechanism / Principle **|** Links **|
