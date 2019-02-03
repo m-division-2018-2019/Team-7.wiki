@@ -33,7 +33,7 @@ This technology can be used in a watch so as to receive messages from other sour
 Fig.4 Message received on a Braille generation watch.
 ***
 3.Braille Nail.
-Braille Nails are a set of 3D-printed press-on nails and a wearable camera badge that can describe nearby objects and environments for the vision impaired. It’s powered by the Google Cloud Vision API and has 85% accuracy.
+They are a set of 3D-printed press-on nails and a wearable camera badge that can describe nearby objects and environments for the vision impaired. It’s powered by the Google Cloud Vision API and has 85% accuracy.
 ![](https://www.normai.net/images/braille-nails-badge.jpg#c)
 The camera badge recognizes the following gestures:
 1.Give a thumbs up to hear a description of what’s in front of you.
