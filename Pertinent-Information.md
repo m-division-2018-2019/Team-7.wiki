@@ -1,12 +1,15 @@
-**As per the selected Need Statement**
+# Pertinent Information
+## **As per the selected Need Statement**
 
-A device capable of receiving message and then converting it to a Braille code has to be designed and prepared.
+A prototype of the device capable of receiving message and then converting it to a Braille code has to be designed, oriented and has to be built.
 ***
 **Where these kind of machines or devices built or designed ? 🤔 🤔 🤔 🤔**
 
-The answer is **YES**. The first practical application of computer translation and production of Braille used mainframe computers at the American Printing House for the Blind of Louisville, Kentuck.
+The answer is **YES**. 
 
-So lets get to the History of it..........
+The first practical application of computer translation and production of Braille used mainframe computers at the American Printing House for the Blind of Louisville, Kentuck.
+
+So lets get to the **History** of it..........
 
 During the 1960s, there was an MIT project to automate the production of braille. Robert Mann wrote and supervised software for braille translation called DOTSYS, while another group created an embossing device which became known as the "M.I.T. Braillemboss.". Eventually, MIT outsourced the software work to Mitre Corporation. The Mitre Corporation team of Robert Gildea, Jonathan Millen, Reid Gerhart and Joseph Sullivan (now president of Duxbury Systems) developed DOTSYS III, the first braille translator written in a portable programming language. DOTSYS III was developed for the Atlanta Public Schools as a public domain program.
 
@@ -15,10 +18,76 @@ At the first International Workshop on Computerized Braille Production, held in 
 An archive of documents on the history of braille, braille translation, and some braille devices is maintained by Duxbury Systems.
 
 ![](https://wp-assets.futurism.com/2017/05/Braille-device.jpg)
-Image credit: Lemelson/MIT
+
+Fig.1 MIT developed Braille Generator.
+ Image credit: Lemelson/MIT [1]
+
+***
+**As this was the initial innovation or a technology created for the blind society, further with the growth of technology and human needs many more applications and innovations took place. Few of them are listed below -->**
+***
+
+### **_Applications Developed_**
+
+As the technology is being developed extremely faster the needs are also increasing. So the Braille Generator can find vast applications in the day to day life some of them are listed below.
+***
+
+### 1. Digital Reading.
+
+This tech piece can be used to read any on net or digital information , books and many other things. It can be used to work on web too. The main Application of this device is to Print or Generate Braille of the input command
+![](https://camo.githubusercontent.com/e53cc76f8f18d6dcb71fb068ae2e8436d7ce76c7/687474703a2f2f6e6577732e6d69742e6564752f73697465732f6d69742e6564752e6e6577736f66666963652f66696c65732f696d616765732f323031352f4d49542d626c696e642d7265616465722d30315f302e6a7067)
+                                  Fig.2 Braille Generator used to read online content.
+
+![](http://www.ineltec.es/media/k2/items/cache/0e09527b0f5edaa60cf5702119e6a0a2_L.jpg)
+
+Fig.3 My Dot[2]
+
+The design of a mobile device that translates digital texts into Braille can be good news for the 285 million people with visual disabilities in the world. The device - with characteristics similar to a tablet - works with an SD card in which the digital texts are loaded and then translated into mechanical information, that is, points in the Braille system.
+
+ "Through points that go up or down, depending on the information, the texts will be displayed on the surface of the device," Joaquin Casanova, a physicist at the National Autonomous University of Mexico and a member of the Center's scholarship group, told SciDev.Net. of Technology and Innovation (CTIN).
+
+The project, gestated by young fellows of the CTIN, is in a 65 percent advance that includes the complete development of a software capable of translating digital texts into the Braille system. The following steps contemplate closing the hardware and defining the design.
+
+Most of the devices that exist in the market try to respond to the problem of access to information for people with visual disabilities through text-to-speech software.
+
+***
+
+### 2. Dot Braille Watch.
+
+This technology can be used in a watch so as to receive the messages from other sources. It can also be used to check the time, location, etc.
+
+![](https://hodinkee.imgix.net/uploads/images/1488294728663-0gzwhs2v1wpuxl42-26e62f7da361d43958cfa137b135e0ce/10403939_912498985532484_1684106364752575087_o.jpg?ixlib=rails-1.1.0&auto=format&ch=Width%2CDPR%2CSave-Data&fit=crop&fm=jpg&q=55&usm=12&w=700&s=0cd8f529a62059302802690ff3a52652)
+                                 
+Fig.4 Dot Braille Watch [3]
+
+It's not something most of us think about on a daily basis, but most watches are basically useless for the visually impaired. Traditionally, the solution to this was to make watches with crystals that could flip up, allowing the wearer to feel the hands. These tended to be poorly made and touching the hands is a really good way to throw a watch off over time. But there are more creative solutions out there. Meet the Dot, a sleek motorized smartwatch that uses braille to give the wearer the time.
+
+The Dot works in a pretty straightforward manner. Underneath the dial are four motorized modules, each with six possible dots. Each dot can be raised or lowered individually, so the Dot can display up to four braille characters at a time. The wearer then just reads the dial as he or she would a piece of paper with braille on it. The dial is concave to offer a protective rim around the braille modules themselves, making it easier to wear the watch day in and day out.
+
+***
+
+### 3.Braille Nail.
+
+They are a set of 3D-printed press-on nails and a wearable camera badge that can describe nearby objects and environments for the vision impaired. It’s powered by the Google Cloud Vision API and has 85% accuracy.
+
+![](https://www.normai.net/images/braille-nails-badge.jpg#c)
+                                            Fig.3 Braille Nails [4]
+
+
+The camera badge recognizes the following gestures:
+
+1.Give a thumbs up to hear a description of what’s in front of you.
+
+2.Point at the sky to hear a weather report.
+
+3.Hold up your hand to hear your current location.
+
+Braille Nails can give the visually impaired more information and feedback about the world around them, and engineers are 
+exploring ways to make the experience more conversational with different voices or personalities to choose from.
+***
+**And their exist many more application of Braille generator.........................................**
 ***
 _As the device we want to create or recreate is already been developed we will take the information of the components and the electronic circuits used._
-***
+
 **Components**
 🕵️‍♂️🕵️‍♂️🕵️‍♂️🕵️‍♂️🕵️‍♂️🕵️‍♂️
 1. Arduino Mega 2560.
@@ -32,13 +101,12 @@ _As the device we want to create or recreate is already been developed we will t
 9. Camera.
 
 Credits 👍 🥇 
+
 https://www.youtube.com/watch?v=Cs96dkFg2wA            
 https://www.youtube.com/watch?v=e5dcvkylgz4                                                  
 https://www.youtube.com/watch?v=v1g8lJbK9u4&t=15s
 ***
 **Components and Their Mechanisms** are listed in the table below
-
-The main Application of this device is to Print or Generate Braille of the input command
 
 | Serial No. | Components Used | Image | Mechanism / Principle | Links |
 |---|----|---|---|---|
@@ -59,6 +127,16 @@ References
 2. https://www.youtube.com/watch?v=Cs96dkFg2wA            
 3. https://www.youtube.com/watch?v=e5dcvkylgz4
 4. https://www.techwalla.com/articles/the-functions-of-a-breadboard
+--------------------------------------------------------------------------------------------------------------------------
+[1] https://www.cnet.com/news/portable-braille-translator-mit-students-team-tactile/. A page describing the work of MIT students in creating the braille generator.
+
+[2] http://www.ineltec.es/es/noticias-ineltec/item/140-mydot-permitira-traducir-textos-digitales-a-braille
+A Spanish site which introduced a Braille Printing machine as My Dot.
+
+[3] https://www.hodinkee.com/articles/dot-braille-smartwatch-visually-impaired. The Dot Braille watch which can be used to check time by visually impaired persons.
+
+[4] https://youtu.be/y2kgmFjJy7E
+***
 
 ***
 
