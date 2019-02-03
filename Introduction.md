@@ -27,11 +27,20 @@ Fig.3 Braille Generator used to read online content.
 ![](http://www.ineltec.es/media/k2/items/cache/0e09527b0f5edaa60cf5702119e6a0a2_L.jpg)
 ***
 2. Digital Messaging.
-this technology can be used in a watch so as to receive messages from other source and can be able to receive. It can also be used to check the time, location, etc.
+This technology can be used in a watch so as to receive messages from other source and can be able to receive. It can also be used to check the time, location, etc.
 
 ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRjQiAeFwcAF9VLJI5bkOzsgxUYeI5U-PnsgVkQNBM5N4tHgmjm)![](https://static.dezeen.com/uploads/2017/09/dot-braille-smartwatch_dezeen_2364_col_3-SQUARE.jpg)
 Fig.4 Message received on a Braille generation watch.
 ***
+3.Braille Nail.
+Braille Nails are a set of 3D-printed press-on nails and a wearable camera badge that can describe nearby objects and environments for the vision impaired. It’s powered by the Google Cloud Vision API and has 85% accuracy.
+![](https://www.normai.net/images/braille-nails-badge.jpg#c)
+The camera badge recognizes the following gestures:
+Give a thumbs up to hear a description of what’s in front of you.
+Point at the sky to hear a weather report.
+Hold up your hand to hear your current location.
+Braille Nails can give the visually impaired more information and feedback about the world around them, and Shiseido is exploring ways to make the experience more conversational with different voices or personalities to choose from.
+
 **And their exist many more application of Braille generator.........................................**
  
 ***
