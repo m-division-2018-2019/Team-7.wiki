@@ -17,3 +17,9 @@ All the alphabets ,numbers or characters in braille are represented by a maximum
 ![](https://images.adsttc.com/media/images/5930/c204/e58e/ced5/4700/00f3/slideshow/braille.jpg?1496367618)
                                    Fig.2 Braille Language Rules [2]
 ***
+References:
+Web Page
+
+[1] Artist Designs Universal Typeface That Combines Braille With English Alphabet,  https://twistedsifter.com/2018/04/universal-typeface-combines-braille-with-english-alphabet/
+
+[2] https://www.archdaily.com/872710/a-simple-guide-to-using-the-ada-standards-for-accessible-design-guidelines/5930c204e58eced5470000f3-a-simple-guide-to-using-the-ada-standards-for-accessible-design-guidelines-image
