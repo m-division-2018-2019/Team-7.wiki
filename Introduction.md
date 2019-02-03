@@ -1,4 +1,4 @@
-# Need Statement
+* # Need Statement
 ## Braille Generator
 Having a refresh-able _Braille generating machine_ will help _Blind people to access information easily_. The machine is supposed to send data from smartphones or any other electronic device capable of sending a message or signals.
 
@@ -36,10 +36,10 @@ Fig.4 Message received on a Braille generation watch.
 Braille Nails are a set of 3D-printed press-on nails and a wearable camera badge that can describe nearby objects and environments for the vision impaired. It’s powered by the Google Cloud Vision API and has 85% accuracy.
 ![](https://www.normai.net/images/braille-nails-badge.jpg#c)
 The camera badge recognizes the following gestures:
-Give a thumbs up to hear a description of what’s in front of you.
-Point at the sky to hear a weather report.
-Hold up your hand to hear your current location.
-Braille Nails can give the visually impaired more information and feedback about the world around them, and Shiseido is exploring ways to make the experience more conversational with different voices or personalities to choose from.
+1. Give a thumbs up to hear a description of what’s in front of you.
+2.Point at the sky to hear a weather report.
+3.Hold up your hand to hear your current location.
+Braille Nails can give the visually impaired more information and feedback about the world around them, and engineers are exploring ways to make the experience more conversational with different voices or personalities to choose from.
 
 **And their exist many more application of Braille generator.........................................**
  
