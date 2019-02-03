@@ -1,6 +1,6 @@
 # Need Statement
 ## Braille Generator
-Having a refresh-able _Braille generating machine_ will help _Blind people to access information easily_. The machine is supposed to send data from smart phones or any other electronic device capable of sending a message or signals.
+Having a refresh-able _Braille generating machine_ will help _Blind people to access information easily_. The machine is supposed to send data from smartphones or any other electronic device capable of sending a message or signals.
 
 ***
 
