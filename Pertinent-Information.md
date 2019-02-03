@@ -70,7 +70,7 @@ The Dot works in a pretty straightforward manner. Underneath the dial are four m
 They are a set of 3D-printed press-on nails and a wearable camera badge that can describe nearby objects and environments for the vision impaired. It’s powered by the Google Cloud Vision API and has 85% accuracy.
 
 ![](https://www.normai.net/images/braille-nails-badge.jpg#c)
-                                            Fig.3 Braille Nails [4]
+                                            Fig.5 Braille Nails [4]
 
 
 The camera badge recognizes the following gestures:
