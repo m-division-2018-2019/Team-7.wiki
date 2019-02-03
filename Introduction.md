@@ -1,4 +1,4 @@
-![](http://www.ineltec.es/media/k2/items/cache/0e09527b0f5edaa60cf5702119e6a0a2_L.jpg)# Need Statement
+# Need Statement
 ## Braille Generator
 Having a refresh-able _Braille generating machine_ will help _Blind people to access information easily_. The machine is supposed to send data from smartphones or any other electronic device capable of sending a message or signals.
 
