@@ -30,6 +30,8 @@ this technology can be used in a watch so as to receive messages from other sour
 
 ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRjQiAeFwcAF9VLJI5bkOzsgxUYeI5U-PnsgVkQNBM5N4tHgmjm)![](https://static.dezeen.com/uploads/2017/09/dot-braille-smartwatch_dezeen_2364_col_3-SQUARE.jpg)
 Fig.4 Message received on a Braille generation watch.
+***
+http://www.ineltec.es/media/k2/items/cache/0e09527b0f5edaa60cf5702119e6a0a2_L.jpg
 
 **And their exist many more application of Braille generator.........................................**
  
