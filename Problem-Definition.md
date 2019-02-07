@@ -4,8 +4,8 @@
             3.chetan k
             4.indrajith
 
-## clients:
-## users:
+## clients:Engineering Exploration faculty
+## users:People with impaired vision
 
 |Slno|Questions|Answer|Question type|
 |-|-|-|-|
@@ -111,8 +111,11 @@ PCC
 ## Ranking of Objectives
 
 1.Beep sound after the completion of a task
+
 2.Compact machine
+
 3.Accessibility by age group
+
 4.Affordability
 
 
@@ -124,7 +127,9 @@ PCC
 # 1.3 Identify constraints
 
 1.The device should have life span of at least 5 years
+
 2.The device should work on battery
+
 3.Only a person has to work on the machine at an instant of time
 
     # Problem Definition 1.2:
@@ -137,6 +142,7 @@ PCC
 # Identify Functions
 
 1.Software should be updated automatically using WIFI
+
 2.The direction of Braille generator should be from left to right
      
      # Problem definition 1.3:
