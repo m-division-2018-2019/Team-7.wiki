@@ -30,8 +30,22 @@ Fig.1 MIT developed Braille Generator.
 
 As the technology is being developed extremely faster the needs are also increasing. So the Braille Generator can find vast applications in the day to day life some of them are listed below.
 ***
+### 1. "Feel The View" by ford
 
-### 1. Digital Reading.
+![](https://cnet2.cbsistatic.com/img/78ZyertyC_G5sHJPFmDwrkknNRs=/1600x900/2018/05/01/f4c4c2c8-a4f4-4274-bd23-c3c5bfacdd8e/screen-shot-2018-05-01-at-9-51-25-am.png)![](https://www.itweb.co.za/static/pictures/2018/05/resized/-fs-Ford-feel-the-view-1-2018.xl.jpg)
+
+Fig.1 Feel the View [2]
+
+Ford has developed a bit of clever cabin technology in the last place you might think would benefit from it -- the windows. The tech, called "Feel The View," uses vibrations in a vehicle's side glass to give the visually impaired a 'view' of what's outside. 
+
+Designed in Italy by Ford in collaboration with Aedo (a startup that develops products for the visually impaired), and agency GTB Roma, this novel device uses a built-in external-facing camera which converts the image of the view into a grayscale image. Those various shades of gray are then translated into vibrations of varying intensity that can be felt by a person's finger on the window itself, affording an almost Braille-like view of the surrounding topography. The system generates up to 255 different levels of vibration through the window. 
+
+You can see how it works in the video below:
+
+https://youtu.be/CDfqPMmNmmk
+
+***
+### 2. Digital Reading.
 
 This tech piece can be used to read any on net or digital information , books and many other things. It can be used to work on web too. The main Application of this device is to Print or Generate Braille of the input command
 ![](https://camo.githubusercontent.com/e53cc76f8f18d6dcb71fb068ae2e8436d7ce76c7/687474703a2f2f6e6577732e6d69742e6564752f73697465732f6d69742e6564752e6e6577736f66666963652f66696c65732f696d616765732f323031352f4d49542d626c696e642d7265616465722d30315f302e6a7067)
@@ -39,7 +53,7 @@ This tech piece can be used to read any on net or digital information , books an
 
 ![](http://www.ineltec.es/media/k2/items/cache/0e09527b0f5edaa60cf5702119e6a0a2_L.jpg)
 
-Fig.3 My Dot[2]
+Fig.3 My Dot[3]
 
 The design of a mobile device that translates digital texts into Braille can be good news for the 285 million people with visual disabilities in the world. The device - with characteristics similar to a tablet - works with an SD card in which the digital texts are loaded and then translated into mechanical information, that is, points in the Braille system.
 
@@ -51,13 +65,13 @@ Most of the devices that exist in the market try to respond to the problem of ac
 
 ***
 
-### 2. Dot Braille Watch.
+### 3. Dot Braille Watch.
 
 This technology can be used in a watch so as to receive the messages from other sources. It can also be used to check the time, location, etc.
 
 ![](https://hodinkee.imgix.net/uploads/images/1488294728663-0gzwhs2v1wpuxl42-26e62f7da361d43958cfa137b135e0ce/10403939_912498985532484_1684106364752575087_o.jpg?ixlib=rails-1.1.0&auto=format&ch=Width%2CDPR%2CSave-Data&fit=crop&fm=jpg&q=55&usm=12&w=700&s=0cd8f529a62059302802690ff3a52652)
                                  
-Fig.4 Dot Braille Watch [3]
+Fig.4 Dot Braille Watch [4]
 
 It's not something most of us think about on a daily basis, but most watches are basically useless for the visually impaired. Traditionally, the solution to this was to make watches with crystals that could flip up, allowing the wearer to feel the hands. These tended to be poorly made and touching the hands is a really good way to throw a watch off over time. But there are more creative solutions out there. Meet the Dot, a sleek motorized smartwatch that uses braille to give the wearer the time.
 
@@ -65,12 +79,12 @@ The Dot works in a pretty straightforward manner. Underneath the dial are four m
 
 ***
 
-### 3.Braille Nail.
+### 4.Braille Nail.
 
 They are a set of 3D-printed press-on nails and a wearable camera badge that can describe nearby objects and environments for the vision impaired. It’s powered by the Google Cloud Vision API and has 85% accuracy.
 
 ![](https://www.normai.net/images/braille-nails-badge.jpg#c)
-                                            Fig.5 Braille Nails [4]
+                                            Fig.5 Braille Nails [5]
 
 
 The camera badge recognizes the following gestures:
@@ -130,12 +144,15 @@ References
 --------------------------------------------------------------------------------------------------------------------------
 [1] https://www.cnet.com/news/portable-braille-translator-mit-students-team-tactile/. A page describing the work of MIT students in creating the braille generator.
 
-[2] http://www.ineltec.es/es/noticias-ineltec/item/140-mydot-permitira-traducir-textos-digitales-a-braille
+[2] https://www.cnet.com/roadshow/news/ford-feel-the-view-blind-visually-impaired-ai-tech-video/
+The innovation by Ford to make feel the visually impaired persons to feel and watch.
+
+[3] http://www.ineltec.es/es/noticias-ineltec/item/140-mydot-permitira-traducir-textos-digitales-a-braille
 A Spanish site which introduced a Braille Printing machine as My Dot.
 
-[3] https://www.hodinkee.com/articles/dot-braille-smartwatch-visually-impaired. The Dot Braille watch which can be used to check time by visually impaired persons.
+[4] https://www.hodinkee.com/articles/dot-braille-smartwatch-visually-impaired. The Dot Braille watch which can be used to check time by visually impaired persons.
 
-[4] https://youtu.be/y2kgmFjJy7E
+[5] https://youtu.be/y2kgmFjJy7E The innovation by Japnese technology and Google API.
 ***
 
 ***
