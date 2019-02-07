@@ -1,8 +1,8 @@
 # Designers:
            ****  1.Bindu Kulkarni
-           ****  2.tejas rattihalli
-           ****  3.chetan k
-           ****  4.indrajith
+           ****  2.Tejas Rattihalli
+           ****  3.Chetan Ksheerasagar
+           ****  4.Indrajith Kesti
 
 ## clients:Engineering Exploration faculty
 ## users:People with impaired vision
