@@ -7,8 +7,8 @@
 ## clients:Engineering Exploration faculty
 ## users:People with impaired vision
 
-|Slno|Questions|Answer|Question type|
-|-|-|-|-|
+|Sl-no| Questions |Answer|Question type|
+|-----|-----------|------|------------|
 
 |1|what kind of design do you prefer|simple design using readily available components|objective|
 |-|-|-|-|
