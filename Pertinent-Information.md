@@ -39,7 +39,7 @@ Fig.1 Feel the View [2]
 Ford has developed a bit of clever cabin technology in the last place you might think would benefit from it -- the windows. The tech, called "Feel The View," uses vibrations in a vehicle's side glass to give the visually impaired a 'view' of what's outside. 
 
 Designed in Italy by Ford in collaboration with Aedo (a startup that develops products for the visually impaired), and agency GTB Roma, this novel device uses a built-in external-facing camera which converts the image of the view into a grayscale image. Those various shades of gray are then translated into vibrations of varying intensity that can be felt by a person's finger on the window itself, affording an almost Braille-like view of the surrounding topography. The system generates up to 255 different levels of vibration through the window. 
-
+In addition to the haptic feedback, Feel The View integrates a vocal assistant plumbed into the vehicle's audio system using a connected AI system to help contextualize the image for blind or partially sighted passengers, letting them know that they're looking at a mountain range, skyscrapers, and so on.
 You can see how it works in the video below:
 
 https://youtu.be/CDfqPMmNmmk
