@@ -105,7 +105,7 @@ PCC
 |Compact machine|**|0|1|1|2|
 |Affordable cost|1|**|1|1|2|
 |Indicator|1|1|**|1|3|
-|Accessibility by age group|0|0|1|**|   
+|Accessibility by age group|0|0|1|**|1| 
 
                 
 ## Ranking of Objectives
