@@ -78,7 +78,7 @@
 4. Accessibility by age group 18-30.
 
 # Problem Definition 1.1
-Design a Braille generator has to be designed which is affordable and compact in size. It should have a indicator which indicates the completion of the text translated and should be accessible by the age group of (18-30).
+Design a Braille which is affordable and compact in size. It should have a indicator which indicates the completion of the text translated and should be accessible by the age group of (18-30).
 ***
 ## 1.3 Identify constraints
 
@@ -90,7 +90,7 @@ Design a Braille generator has to be designed which is affordable and compact in
 
 # Problem Definition 1.2:
 
-Design a Braille generator has to be designed which is affordable and compact in size. It should have a indicator which indicates the completion of the text translated and should be accessible by the age group of (18-30). It is required that the machine should work for a minimum of 5 years on battery without any problems and it should be compatible for 1 person at a time.
+Design a Braille generator  which is affordable and compact in size. It should have a indicator which indicates the completion of the text translated and should be accessible by the age group of (18-30). It is required that the machine should work for a minimum of 5 years on battery without any problems and it should be compatible for 1 person at a time.
 *** 
 ## Identify Functions
 
@@ -100,7 +100,7 @@ Design a Braille generator has to be designed which is affordable and compact in
      
 # Problem definition 1.3:
 
-Design a Braille generator has to be designed which is affordable and compact in size. It should have a indicator which indicates the completion of the text translated and should be accessible by the age group of (18-30). It is required that the machine should work for a minimum of 5 years on battery without any problems and it should be compatible for 1 person at a time. If the machine software gets new version then it will get updated automatically over Wi-Fi and the working of the machine is from Left --> Right.
+Design a Braille generator which is affordable and compact in size. It should have a indicator which indicates the completion of the text translated and should be accessible by the age group of (18-30). It is required that the machine should work for a minimum of 5 years on battery without any problems and it should be compatible for 1 person at a time. If the machine software gets new version then it will get updated automatically over Wi-Fi and the working of the machine is from Left --> Right.
 
 
 
