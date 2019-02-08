@@ -35,7 +35,7 @@
 |17|Where do you wish to install the machine|It should be installed in blind school|Constraint|
 |18|What type of material you want the machine to be made up of|It should be made of plastic|Constraint|
 |19|By what mode of energy do you what the machine to work|Machine can work on batteries or DC supply |Constraint|
-|20|How do you want the machine to indicate after completion|By beeping|Function / Constraint|
+|20|How do you want the machine to indicate after completion|By beeping|Constraint/Function|
 |-|-|-|-|
 |21|What are the modes to update the machine|Software should be updated automatically using WIFI|Function|
 |22|Which direction do you want the braille to work|From left to right|Function|
