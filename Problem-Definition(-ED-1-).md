@@ -30,11 +30,11 @@
 |13|Should it include a user manual|It should include user manual|Constraint|
 |14|What should be the cost of the machine|It should be affordable|Constraint|
 |15|Do you want GPS to be Preloaded|GPS has to be loaded in the machine|Objective|
-|16|Where do you wish to install the machine|It should be installed in blind school|Objective|
-|17|What are the modes to update the machine|Software should be updated automatically using WIFI|function|
+|16|Where do you wish to install the machine|It should be installed in blind school|Constraint|
+|17|What are the modes to update the machine|Software should be updated automatically using WIFI|Function|
 |18|What type of material you want the machine to be made up of|It should be made of plastic|Constraint|
 |19|What type of string must be included|Both numbers and alphabets|Constraint|
-|20|By what mode of energy do you what the machine to work|Machine should work on batteries|Constraint|
+|20|By what mode of energy do you what the machine to work|Machine can work on batteries or DC supply |Constraint|
 |21|Which direction do you want the braille to work|From left to right|Function|
 |22|What must be the reading speed|It must be moderate|Function|
 |23|What type of connectivity do you need|Bluetooth connectivity must be available|Function|
