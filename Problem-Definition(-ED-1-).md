@@ -29,7 +29,7 @@
 |12|Do you need any health tracking system|Health tracking is mandatory|Objective|
 |13|Should it include a user manual|It should include user manual|Constraint|
 |14|What should be the cost of the machine|It should be affordable|Constraint|
-|15|Do you want GPS to be Pre loaded|GPS has to be loaded in the machine|Objective|
+|15|Do you want GPS to be Preloaded|GPS has to be loaded in the machine|Objective|
 |16|Where do you wish to install the machine|It should be installed in blind school|Objective|
 |17|What are the modes to update the machine|Software should be updated automatically using WIFI|function|
 |18|What type of material you want the machine to be made up of|It should be made of plastic|Constraint|
@@ -88,7 +88,7 @@ Design a Braille which is affordable and compact in size. It should have a indic
 
 3.Only a person has to work on the machine at an instant of time.
 
-# Problem Definition 1.2:
+# Problem Definition 1.2
 
 Design a Braille generator  which is affordable and compact in size. It should have a indicator which indicates the completion of the text translated and should be accessible by the age group of (18-30). It is required that the machine should work for a minimum of 5 years on battery without any problems and it should be compatible for 1 person at a time.
 *** 
@@ -98,7 +98,7 @@ Design a Braille generator  which is affordable and compact in size. It should h
 
 2.The direction of Braille generator should be from left to right.
      
-# Problem definition 1.3:
+# Problem definition 1.3
 
 Design a Braille generator which is affordable and compact in size. It should have a indicator which indicates the completion of the text translated and should be accessible by the age group of (18-30). It is required that the machine should work for a minimum of 5 years on battery without any problems and it should be compatible for 1 person at a time. If the machine software gets new version then it will get updated automatically over Wi-Fi and the working of the machine is from Left --> Right.
 
