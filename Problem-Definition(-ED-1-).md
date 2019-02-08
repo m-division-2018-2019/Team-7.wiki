@@ -33,7 +33,7 @@
 |16|Where do you wish to install the machine|It should be installed in blind school|Constraint|
 |17|What are the modes to update the machine|Software should be updated automatically using WIFI|Function|
 |18|What type of material you want the machine to be made up of|It should be made of plastic|Constraint|
-|19|What type of string must be included|Both numbers and alphabets|Constraint|
+|19|What type of string must be included|Both numbers and alphabets|Objective|
 |20|By what mode of energy do you what the machine to work|Machine can work on batteries or DC supply |Constraint|
 |21|Which direction do you want the braille to work|From left to right|Function|
 |22|What must be the reading speed|It must be moderate|Function|
@@ -45,7 +45,7 @@
 |1|According to clients need the size of the machine should be compact|Device should weigh less|
 |2|The machine should be affordable|Budget for the machine should be less than 4000|
 |3|The client wants a beep sound to be made after completion of a task|It can be made possible|
-|4|Accessibility by age groups|Accessibility by age group can be done|
+|4|String Type translated|Machine must translate English alphabets and numerical to Braille|
                       
 ***
 # 1.1 Identify client's objectives
@@ -57,28 +57,28 @@
 |1|The size of the machine should be compact|
 |2|The machine should be affordable|
 |3|A beep sound after the completion of a task|
-|4|Accessibility by age group|
+|4|String type|
 
 # 1.2 Prioritize the identified design objectives
 ### PCC        
 
-|Objectives|Compact machine|Affordable cost|Indicator|Accessibility by age group|score|
+|Objectives|Compact machine|Affordable cost|Indicator|String translated|score|
 |-|-|-|-|-|-|
 |Compact machine|**|0|1|1|2|
 |Affordable cost|1|**|1|1|3|
-|Indicator|0|0|**|1|1|
-|Accessibility by age group|0|0|0|**|0| 
+|Indicator|0|0|**|0|0|
+|String translated|0|0|1|**|1| 
 
                 
 ## Ranking of Objectives
 
 1. Affordable Cost.
 2. Compact Machine.
-3. Indicator.
-4. Accessibility by age group 18-30.
+3. String Translate.
+4. Indicator.
 
 # Problem Definition 1.1
-Design a Braille which is affordable and compact in size. It should have a indicator which indicates the completion of the text translated and should be accessible by the age group of (18-30).
+Design a Braille which is affordable and compact in size machine. It should translate the string containing both English alphabets and numerical. It should contain an indicator which indicates the completion of translation.
 ***
 ## 1.3 Identify constraints
 
@@ -90,7 +90,7 @@ Design a Braille which is affordable and compact in size. It should have a indic
 
 # Problem Definition 1.2
 
-Design a Braille generator  which is affordable and compact in size. It should have a indicator which indicates the completion of the text translated and should be accessible by the age group of (18-30). It is required that the machine should work for a minimum of 5 years on battery without any problems and it should be compatible for 1 person at a time.
+Design a Braille which is affordable and compact in size machine. It should translate the string containing both English alphabets and numerical. It should contain an indicator which indicates the completion of translation. It is required that the machine should work for a minimum of 5 years on battery without any problems and it should be compatible for 1 person at a time.
 *** 
 ## Identify Functions
 
@@ -100,7 +100,7 @@ Design a Braille generator  which is affordable and compact in size. It should h
      
 # Problem definition 1.3
 
-Design a Braille generator which is affordable and compact in size. It should have a indicator which indicates the completion of the text translated and should be accessible by the age group of (18-30). It is required that the machine should work for a minimum of 5 years on battery without any problems and it should be compatible for 1 person at a time. If the machine software gets new version then it will get updated automatically over Wi-Fi and the working of the machine is from Left --> Right.
+Design a Braille which is affordable and compact in size machine. It should translate the string containing both English alphabets and numerical. It should contain an indicator which indicates the completion of translation. It is required that the machine should work for a minimum of 5 years on battery without any problems and it should be compatible for 1 person at a time. If the machine software gets new version then it will get updated automatically over Wi-Fi and the working of the machine is from Left --> Right.
 
 
 
