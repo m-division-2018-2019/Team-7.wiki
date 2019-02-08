@@ -16,29 +16,31 @@
 |Sl-no| Questions |Answer|Question type|
 |-----|-----------|------|------------|
 |1|What kind of design do you prefer|Simple design using readily available components|Objective|
-|2|What should be the age limit|It should be 18-31 years|Constraint|
-|3|What color do you prefer|Any color|Constraint|
-|4|What should be the size of the machine|It should be compact|Constraint|
-|5|What must be the life span|It should work at least for 5 years|Constraint|
-|6|How many people should work on the machine|One person at a time|Constraint|
-|7|What language do you prefer|English is preferred|Objective|
-|8|Do you what the machine to be waterproof|Waterproofing is mandatory|Objective|
-|9|Do you want the machine to store any kind of data|If possible it should store some amount of data|Constraint|
-|10|Do you want the machine to be compatible with google translator|Yes, it should be supported with google translator|Constraint|
-|11|What type of input device you want to be connected|Keyboard and display should be available|Objective|
-|12|Do you need any health tracking system|Health tracking is mandatory|Objective|
-|13|Should it include a user manual|It should include user manual|Constraint|
-|14|What should be the cost of the machine|It should be affordable|Constraint|
-|15|Do you want GPS to be Preloaded|GPS has to be loaded in the machine|Objective|
-|16|Where do you wish to install the machine|It should be installed in blind school|Constraint|
-|17|What are the modes to update the machine|Software should be updated automatically using WIFI|Function|
+|2|What language do you prefer|English is preferred|Objective|
+|3|Do you what the machine to be waterproof|Waterproofing is mandatory|Objective|
+|4|What type of input device you want to be connected|Keyboard and display should be available|Objective|
+|5|Do you need any health tracking system|Health tracking is mandatory|Objective|
+|6|Do you want GPS to be Preloaded|GPS has to be loaded in the machine|Objective|
+|7|What type of string must be included|Both numbers and alphabets|Objective|
+|-|-|-|-|
+|8|What should be the age limit|It should be 18-31 years|Constraint|
+|9|What color do you prefer|Any color|Constraint|
+|10|What should be the size of the machine|It should be compact|Constraint|
+|11|What must be the life span|It should work at least for 5 years|Constraint|
+|12|How many people should work on the machine|One person at a time|Constraint|
+|13|Do you want the machine to store any kind of data|If possible it should store some amount of data|Constraint|
+|14|Do you want the machine to be compatible with google translator|Yes, it should be supported with google translator|Constraint|
+|15|Should it include a user manual|It should include user manual|Constraint|
+|16|What should be the cost of the machine|It should be affordable|Constraint|
+|17|Where do you wish to install the machine|It should be installed in blind school|Constraint|
 |18|What type of material you want the machine to be made up of|It should be made of plastic|Constraint|
-|19|What type of string must be included|Both numbers and alphabets|Objective|
-|20|By what mode of energy do you what the machine to work|Machine can work on batteries or DC supply |Constraint|
-|21|Which direction do you want the braille to work|From left to right|Function|
-|22|What must be the reading speed|It must be moderate|Function|
-|23|What type of connectivity do you need|Bluetooth connectivity must be available|Function|
-|24|How do you want the machine to indicate after completion|By beeping|Function / Constraint
+|19|By what mode of energy do you what the machine to work|Machine can work on batteries or DC supply |Constraint|
+|20|How do you want the machine to indicate after completion|By beeping|Function / Constraint|
+|-|-|-|-|
+|21|What are the modes to update the machine|Software should be updated automatically using WIFI|Function|
+|22|Which direction do you want the braille to work|From left to right|Function|
+|23|What must be the reading speed|It must be moderate|Function|
+|24|What type of connectivity do you need|Bluetooth connectivity must be available|Function|
 ***
 |Slno|Observation and from lit survey|Requirements|
 |----|-------------------------------|------------|
