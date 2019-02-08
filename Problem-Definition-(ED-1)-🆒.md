@@ -46,7 +46,7 @@
 |----|-------------------------------|------------|
 |1|According to clients need the size of the machine should be compact|Device should weigh less|
 |2|The machine should be affordable|Budget for the machine should be less than 4000|
-|3|The client wants a beep sound to be made after completion of a task|It can be made possible|
+|3|The client wants a beep sound to be made when a message is received|It can be made possible|
 |4|String containing alphabets and numerical must be translated|Google / Braille translator should be paired with the device|
                       
 ***
@@ -58,17 +58,17 @@
 |-|-|                      
 |1|The size of the machine should be compact|
 |2|The machine should be affordable|
-|3|A beep sound after the completion of a task|
+|3|A beep to indicate received message|
 |4|String type|
 
 # 1.2 Prioritize the identified design objectives
 ### PCC        
 
-|Objectives|Compact machine|Affordable cost|Indicator|String translated|score|
+|Objectives|Compact machine|Affordable cost|Message received indication|String translated|score|
 |-|-|-|-|-|-|
 |Compact machine|**|0|1|1|2|
 |Affordable cost|1|**|1|1|3|
-|Indicator|0|0|**|0|0|
+|Message received indication|0|0|**|0|0|
 |String translated|0|0|1|**|1| 
 
                 
@@ -77,10 +77,10 @@
 1. Affordable Cost.
 2. Compact Machine.
 3. String Translate.
-4. Indicator.
+4. Message received indication.
 
 # Problem Definition 1.1
-Design a Braille which is affordable and compact in size machine. It should translate the string containing both English alphabets and numerical. It should contain an indicator which indicates the completion of translation.
+Design a Braille which is affordable and compact in size machine. It should translate the string containing both English alphabets and numerical. It should contain an indicator which indicates the message received.
 ***
 ## 1.3 Identify constraints
 
@@ -92,7 +92,7 @@ Design a Braille which is affordable and compact in size machine. It should tran
 
 # Problem Definition 1.2
 
-Design a Braille which is affordable and compact in size machine. It should translate the string containing both English alphabets and numerical. It should contain an indicator which indicates the completion of translation. It is required that the machine should work for a minimum of 5 years on battery without any problems and it should be compatible for one person at a time.
+Design a Braille which is affordable and compact in size machine. It should translate the string containing both English alphabets and numerical. It should contain an indicator which indicates the message received. It is required that the machine should work for a minimum of 5 years on battery without any problems and it should be compatible for one person at a time.
 *** 
 ## Identify Functions
 
@@ -102,7 +102,7 @@ Design a Braille which is affordable and compact in size machine. It should tran
      
 # Problem definition 1.3
 
-Design a Braille which is affordable and compact in size machine. It should translate the string containing both English alphabets and numerical. It should contain an indicator which indicates the completion of translation. It is required that the machine should work for a minimum of 5 years on battery without any problem and it should be compatible for one person at a time. If the machine software gets a new version then it will get updated automatically over Wi-Fi and the working of the machine is from Left --> Right.
+Design a Braille which is affordable and compact in size machine. It should translate the string containing both English alphabets and numerical. It should contain an indicator which indicates the message received. It is required that the machine should work for a minimum of 5 years on battery without any problem and it should be compatible for one person at a time. If the machine software gets a new version then it will get updated automatically over Wi-Fi and the working of the machine is from Left --> Right.
 
 
 
