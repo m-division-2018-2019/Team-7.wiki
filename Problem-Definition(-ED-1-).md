@@ -84,7 +84,7 @@ Design a Braille which is affordable and compact in size machine. It should tran
 
 1.The device should have life span of at least 5 years.
 
-2.The device should work on battery.
+2.The device can work on battery or DC supply.
 
 3.Only a person has to work on the machine at an instant of time.
 
