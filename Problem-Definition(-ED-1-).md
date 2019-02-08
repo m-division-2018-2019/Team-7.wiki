@@ -43,7 +43,7 @@
 |Slno|Observation and from lit survey|Requirements|
 |----|-------------------------------|------------|
 |1|According to clients need the size of the machine should be compact|Device should weigh less|
-|2|The machine should be affordable|Budget for the machine should be less than 1000|
+|2|The machine should be affordable|Budget for the machine should be less than 4000|
 |3|The client wants a beep sound to be made after completion of a task|It can be made possible|
 |4|Accessibility by age groups|Accessibility by age group can be done|
                       
