@@ -28,7 +28,7 @@ Fig.1 MIT developed Braille Generator.
 
 ### **_Applications Developed_**
 
-As the technology is being developed extremely faster the needs are also increasing. So the Braille Generator can find vast applications in the day to day life some of them are listed below.
+As the technology is being developed extremely faster the needs are also increasing. So the Braille Generator can find vast applications in the day to day life.Some of them are listed below.
 ***
 ### 1. "Feel The View" by Ford
 
