@@ -31,7 +31,7 @@
 |14|What should be the cost of the machine|It should be affordable|Constraint|
 |15|Do you want GPS to be Pre loaded|GPS has to be loaded in the machine|Objective|
 |16|Where do you wish to install the machine|It should be installed in blind school|Objective|
-|17|What are the modes to update the machine|Foftware should be updated automatically using WIFI|function|
+|17|What are the modes to update the machine|Software should be updated automatically using WIFI|function|
 |18|What type of material you want the machine to be made up of|It should be made of plastic|Constraint|
 |19|What type of string must be included|Both numbers and alphabets|Constraint|
 |20|By what mode of energy do you what the machine to work|Machine should work on batteries|Constraint|
