@@ -31,7 +31,10 @@ Fig.1 MIT developed Braille Generator.
 As the technology is being developed extremely faster the needs are also increasing. So the Braille Generator can find vast applications in the day to day life.Some of them are listed below.
 ***
 ###  "Braille Printer"
- Braille Printers are specialized printer that are used for printing in Braille Format.The Printer receives data from the computer and then prints the data on to paper.
+ Braille Printers are specialized printer that are used for printing in Braille Format.The Printer receives data from the computer and then prints the data on to paper.Braille printer based on the Arduino  IDE which an work with a variety of microcontrollers and parts with minor code modifications.
+It is capable of many Modes...
+ some modes are  6 dot braille(standard and larger format),Moon mode,Graphics mode.
+
 
 ![](https://venturebeat.com/wp-content/uploads/2014/11/braigo-braille-printer.jpg?strip=all)
   
@@ -146,7 +149,8 @@ References
 2. https://www.youtube.com/watch?v=Cs96dkFg2wA            
 3. https://www.youtube.com/watch?v=e5dcvkylgz4
 4. https://www.techwalla.com/articles/the-functions-of-a-breadboard
---------------------------------------------------------------------------------------------------------------------------
+5. https://www.youtube.com/watch?v=692HCZMZ5r4
+-------------------------------------------------------------------------------------------------------------------------
 [1] https://www.cnet.com/news/portable-braille-translator-mit-students-team-tactile/. A page describing the work of MIT students in creating the braille generator.
 
 [2] https://www.cnet.com/roadshow/news/ford-feel-the-view-blind-visually-impaired-ai-tech-video/
@@ -158,6 +162,7 @@ A Spanish site which introduced a Braille Printing machine as My Dot.
 [4] https://www.hodinkee.com/articles/dot-braille-smartwatch-visually-impaired. The Dot Braille watch which can be used to check time by visually impaired persons.
 
 [5] https://youtu.be/y2kgmFjJy7E The innovation by Japnese technology and Google API.
+[6]https://hackaday.io/project/20239-braille-printer 
 ***
 
 ***
