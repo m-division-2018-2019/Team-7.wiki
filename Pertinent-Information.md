@@ -32,7 +32,7 @@ As the technology is being developed extremely faster the needs are also increas
 ***
 ###  "Braille Printer"
  Braille Printers are specialized printer that are used for printing in Braille Format.
-![](http://3dprint.com/wp-content/uploads/2015/03/l.gif)
+![](https://venturebeat.com/wp-content/uploads/2014/11/braigo-braille-printer.jpg?strip=all)
   
 ### 1. "Feel The View" by Ford
 
