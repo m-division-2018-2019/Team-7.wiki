@@ -31,7 +31,8 @@ Fig.1 MIT developed Braille Generator.
 As the technology is being developed extremely faster the needs are also increasing. So the Braille Generator can find vast applications in the day to day life.Some of them are listed below.
 ***
 ###  "Braille Printer"
- Braille Printers are specialized printer that are used for printing in Braille Format.
+ Braille Printers are specialized printer that are used for printing in Braille Format.The Printer receives data from the computer and then prints the data on to paper.
+
 ![](https://venturebeat.com/wp-content/uploads/2014/11/braigo-braille-printer.jpg?strip=all)
   
 ### 1. "Feel The View" by Ford
