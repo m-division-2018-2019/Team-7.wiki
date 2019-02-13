@@ -30,6 +30,10 @@ Fig.1 MIT developed Braille Generator.
 
 As the technology is being developed extremely faster the needs are also increasing. So the Braille Generator can find vast applications in the day to day life.Some of them are listed below.
 ***
+###  "Braille Printer"
+ Braille Printers are specialized printer that are used for printing in Braille Format.
+![](https://in.images.search.yahoo.com/images/view;_ylt=AwrwJUVEG2RcDVgAgDG9HAx.;_ylu=X3oDMTI0OTNwMDdkBHNlYwNzcgRzbGsDaW1nBG9pZAM2ZGYyMzhhN2E1NDBjM2QxZDZmYzA3Y2MxZTY3OWNjNQRncG9zAzEzMwRpdANiaW5n?back=https%3A%2F%2Fin.images.search.yahoo.com%2Fsearch%2Fimages%3Fp%3Dbraille%2Bprinter%26fr%3Dmcafee%26fr2%3Dpiv-web%26nost%3D1%26tab%3Dorganic%26ri%3D133&w=500&h=345&imgurl=img.cdn2.vietnamnet.vn%2FImages%2Fenglish%2F2017%2F02%2F24%2F13%2F20170224134753-scitech-print.jpg&rurl=http%3A%2F%2Fenglish.vietnamnet.vn%2Ffms%2Fscience-it%2F173343%2Fbraille-printer-created-by-da-nang-students-goes-global.html&size=37.7KB&name=%3Cb%3EBraille+printer%3C%2Fb%3E+created+by+Da+Nang+students+goes+global+-+News+VietNamNet&p=braille+printer&oid=6df238a7a540c3d1d6fc07cc1e679cc5&fr2=piv-web&fr=mcafee&tt=%3Cb%3EBraille+printer%3C%2Fb%3E+created+by+Da+Nang+students+goes+global+-+News+VietNamNet&b=121&ni=21&no=133&ts=&tab=organic&sigr=13f8edmmj&sigb=13ideq0is&sigi=12kok0hvu&sigt=12g6d8vu2&sign=12g6d8vu2&.crumb=AGnH7BcAKnK&fr=mcafee&fr2=piv-web)
+  
 ### 1. "Feel The View" by Ford
 
 ![](https://cnet2.cbsistatic.com/img/78ZyertyC_G5sHJPFmDwrkknNRs=/1600x900/2018/05/01/f4c4c2c8-a4f4-4274-bd23-c3c5bfacdd8e/screen-shot-2018-05-01-at-9-51-25-am.png)![](https://www.itweb.co.za/static/pictures/2018/05/resized/-fs-Ford-feel-the-view-1-2018.xl.jpg)
