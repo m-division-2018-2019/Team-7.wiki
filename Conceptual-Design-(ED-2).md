@@ -24,6 +24,7 @@ Design a Braille which is affordable and compact in size machine. It should tran
 ### Glass Box Representation
 
 **Glass Box Representation of Each Individual Function**
+
 _Function 1_
 
 _Function 2_
