@@ -13,7 +13,7 @@
 ***
 ### Users:People with impaired vision.
 
-|Sl-no| Questions |Answer|Question type|
+|Sl. No| Questions |Answer|Question type|
 |-----|-----------|------|------------|
 |1|What kind of design do you prefer|Simple design using readily available components|Objective|
 |2|What language do you prefer|English is preferred|Objective|
@@ -40,9 +40,11 @@
 |21|What are the modes to update the machine|Software should be updated automatically using WIFI|Function|
 |22|Which direction do you want the braille to work|From left to right|Function|
 |23|What must be the reading speed|It must be moderate|Function|
-|24|What type of connectivity do you need|Bluetooth connectivity must be available|Function|
+|24|How should the generated output be displayed| By embossing on a paper|Function|
+|25|What type of connectivity do you need|Bluetooth connectivity must be available|Function|
+|26|How the paper embossed with Braille be taken out|The paper should be sliced automatically|Function|
 ***
-|Slno|Observation and from lit survey|Requirements|
+|Sl. No|Observation and from lit survey|Requirements|
 |----|-------------------------------|------------|
 |1|According to clients need the size of the machine should be compact|Device should weigh less|
 |2|The machine should be affordable|Budget for the machine should be less than 4000|
@@ -58,17 +60,17 @@
 |-|-|                      
 |1|The size of the machine should be compact|
 |2|The machine should be affordable|
-|3|A beeper to indicate received message|
+|3|A Indicator|
 |4|String type|
 
 # 1.2 Prioritize the identified design objectives
 ### PCC        
 
-|Objectives|Compact machine|Affordable cost|Message received beeper|String translated|score|
+|Objectives|Compact machine|Affordable cost|Indicator|String translated|score|
 |-|-|-|-|-|-|
 |Compact machine|**|0|1|1|2|
 |Affordable cost|1|**|1|1|3|
-|Message received beeper|0|0|**|0|0|
+|Indicator|0|0|**|0|0|
 |String translated|0|0|1|**|1| 
 
                 
@@ -77,7 +79,7 @@
 1. Affordable Cost.
 2. Compact Machine.
 3. String Translate.
-4. Message received beeper.
+4. Indicator.
 
 # Problem Definition 1.1
 Design a Braille which is affordable and compact in size machine. It should translate the string containing both English alphabets and numerical. It should contain an indicator which beeps when a message is received.
@@ -96,13 +98,17 @@ Design a Braille which is affordable and compact in size machine. It should tran
 *** 
 ## Identify Functions
 
-1.Software should be updated automatically using Wi-Fi.
+1.Embossing the Braille generated, on a Paper.
 
 2.The direction of Braille generator should be from left to right.
+
+3.The paper with embossed Braille should be sliced automatically.
+
+4.Software should be updated automatically using Wi-Fi.
      
 # Problem definition 1.3
 
-Design a Braille which is affordable and compact in size machine. It should translate the string containing both English alphabets and numerical. It should contain an indicator which beeps when a message is received. It is required that the machine should work for a minimum of 5 years on battery without any problem and it should be compatible for one person at a time. If the machine software gets a new version then it will get updated automatically over Wi-Fi and the working of the machine is from Left --> Right.
+Design a Braille which is **_affordable and compact in size_** machine. It should translate the **_string containing both English alphabets and numerical_**. It should contain an **_indicator_** which beeps when a message is received. It is required that the machine should work for a minimum of 5 years on battery without any problem and it should be compatible for one person at a time. The Braille converted / generated should be **embossed on a paper** which is readable by the blind person and the working of the machine is from **Left --> Right**. The paper with embossed Braille should be **sliced automatically** and if the machine software gets a new version then it will get **updated automatically over Wi-Fi**.
 
 
 
