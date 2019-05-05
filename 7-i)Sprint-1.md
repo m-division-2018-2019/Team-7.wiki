@@ -4,7 +4,7 @@
 The Foam Board as a base consists of the DC Motor which is further connected to a rod covered with rubber for the required friction between it and the board.
 ***
 ### Virtual Implementation
-
+![](https://github.com/m-division-2018-2019/Team-7/blob/master/X-VI.png?raw=true)
 ### Practical Implementation
 ![](https://github.com/m-division-2018-2019/Team-7/blob/master/sprint%201.png?raw=true)
 ***
